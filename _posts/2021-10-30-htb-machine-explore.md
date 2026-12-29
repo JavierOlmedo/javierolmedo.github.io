@@ -1,5 +1,7 @@
 ---
 layout: single
+canonical_url: https://hackpuntes.com/posts/hackthebox/machines/explore-writeup/
+sitemap: false
 title: '<span class="htb">Hack The Box - Machine - Explore</span>'
 excerpt: "Welcome to the writeup of the explore machine of the Hack The Box platform. Explore is an easy difficulty machine on android."
 date: 2021-10-30

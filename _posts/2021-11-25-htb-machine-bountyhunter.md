@@ -1,5 +1,7 @@
 ---
 layout: single
+canonical_url: https://hackpuntes.com/posts/hackthebox/machines/bountyhunter-writeup/
+sitemap: false
 title: '<span class="htb">Hack The Box - Machine - BountyHunter</span>'
 excerpt: "Welcome to the writeup of the bountyhunter machine of the Hack The Box platform. BountyHunter is an easy difficulty machine on linux."
 date: 2021-11-25

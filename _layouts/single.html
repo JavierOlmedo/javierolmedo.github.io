@@ -50,6 +50,7 @@ layout: default
           {% endif %}
           {% if page.read_time %}<i class="fa fa-clock-o" aria-hidden="true"></i>&nbsp;{% include read-time.html %}{% endif %}
         </p>
+        {% if page.canonical_url %}<blockquote>This post now lives on <a href="{{ page.canonical_url }}">hackpuntes.com</a>, in English and Spanish.</blockquote>{% endif %}
         {{ content }}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn btn--primary">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>

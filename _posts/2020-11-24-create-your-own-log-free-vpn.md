@@ -1,5 +1,7 @@
 ---
 layout: single
+canonical_url: https://hackpuntes.com/posts/create-your-own-log-free-vpn/
+sitemap: false
 title: '<span class="post">Create your own log-free VPN</span>'
 excerpt: "Having a log-free personal VPN allows you to maintain an acceptable level of anonymity and privacy on the network, this post will show you how to configure one with DigitalOcean."
 date: 2020-11-24
