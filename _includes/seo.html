@@ -32,13 +32,13 @@
   {%- assign author_twitter = author.twitter | replace: "@", "" -%}
 {%- endif -%}
 
-{%- assign page_large_image = "/assets/images/avatar_black.jpg" -%}
+{%- assign page_large_image = "/assets/images/profile.jpg" -%}
 {%- unless page_large_image contains '://' -%}
   {%- assign page_large_image = page_large_image | absolute_url -%}
 {%- endunless -%}
 {%- assign page_large_image = page_large_image | escape -%}
 
-{%- assign page_teaser_image = page.header.teaser | default: "/assets/images/avatar_black.jpg" -%}
+{%- assign page_teaser_image = page.header.teaser | default: "/assets/images/profile.jpg" -%}
 {%- unless page_teaser_image contains '://' -%}
   {%- assign page_teaser_image = page_teaser_image | absolute_url -%}
 {%- endunless -%}
@@ -56,7 +56,7 @@
   {%- assign og_type = "website" -%}
 {%- endif -%}
 
-<title>{{ seo_title | default: site.title }}{% if paginator %}{% unless paginator.page == 1 %} {{ title_separator }} {{ site.data.ui-text[site.locale].page | default: "Page" }} {{ paginator.page }}{% endunless %}{% endif %}</title>
+<title>{{ seo_title | default: site.home_title | default: site.title }}{% if paginator %}{% unless paginator.page == 1 %} {{ title_separator }} {{ site.data.ui-text[site.locale].page | default: "Page" }} {{ paginator.page }}{% endunless %}{% endif %}</title>
 <meta name="description" content="{{ seo_description }}">
 
 <meta name="author" content="{{ author.name | default: "Javier Olmedo" }}">
